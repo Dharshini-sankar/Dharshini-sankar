@@ -1,7 +1,7 @@
 <h1 align="center">Hey there! 👋 I'm Dharshini S</h1>
 
 <p align="center">
-  <strong>Software Engineering Student | Tech Explorer | Creative Coder</strong><br>
+  <strong>Full Stack Developer | Tech Explorer | Creative Coder</strong><br>
   <img src="https://komarev.com/ghpvc/?username=Dharshini-sankar&label=Profile%20views&color=0e75b6&style=flat" />
 </p>
 
