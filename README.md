@@ -11,11 +11,11 @@
 
 ### 👩‍💻 About Me
 
-- 🎓 Pursuing B.E. in Computer Science at Loyola Institute of Technology, Chennai  
+- 🎓 Graduated B.E. in Computer Science at Loyola Institute of Technology, Chennai  
 - 🔭 I’m currently working on **DSA**
-- 🌱 Learning **Next.js**, **AI**, and **cloud deployment**
+- 🌱 Learning **AI**, and **cloud deployment**
 - 👯 Looking to collaborate on **web-based tools**, dashboards, and internships
-- 💬 Ask me about anything tech — especially frontend, React, or Zoho integrations!
+- 💬 Ask me about anything tech — especially frontend, backend, React, or Zoho integrations!
 - ⚡ Fun Fact: I debug code with coffee... and a little crying ☕🐞
 
 ---
